@@ -1,0 +1,10 @@
+{
+  "app": {
+    "title": "Ứng dụng Demo"
+  },
+  "nav": {
+    "home": "Trang chủ",
+    "login": "Đăng nhập",
+    "todos": "Công việc"
+  }
+}

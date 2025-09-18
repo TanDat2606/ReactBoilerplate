@@ -1,0 +1,11 @@
+{
+  "app": {
+    "title": "Demo Application"
+  },
+  "nav": {
+    "home": "Home",
+    "login": "Login",
+    "todos": "Todos",
+    "logout": "Logout"
+  }
+}
