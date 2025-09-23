@@ -72,7 +72,7 @@ export default function LoginPage() {
             placeholder="example@gmail.com"
             required
             autoComplete="email"
-            className="w-full px-3 py-2 border rounded bg-white dark:bg-slate-900 border-slate-300 dark:border-slate-700 text-sm transition-colors"
+            className="w-full px-3 py-2 border rounded bg-white dark:bg-slate-900 border-slate-300 dark:border-slate-700 text-sm"
           />
         </label>
 
@@ -85,14 +85,14 @@ export default function LoginPage() {
             placeholder="••••••••"
             required
             autoComplete="current-password"
-            className="w-full px-3 py-2 border rounded bg-white dark:bg-slate-900 border-slate-300 dark:border-slate-700 text-sm transition-colors"
+            className="w-full px-3 py-2 border rounded bg-white dark:bg-slate-900 border-slate-300 dark:border-slate-700 text-sm"
           />
         </label>
 
         <button
           type="submit"
           disabled={submitting}
-          className="w-full px-3 py-2 rounded bg-slate-900 text-white dark:bg-slate-100 dark:text-slate-900 text-sm font-medium transition-colors hover:bg-slate-800 dark:hover:bg-slate-200 disabled:opacity-60"
+          className="w-full px-3 py-2 rounded bg-slate-900 text-white dark:bg-slate-100 dark:text-slate-900 text-sm font-medium hover:bg-slate-800 dark:hover:bg-slate-200 disabled:opacity-60"
         >
           {submitting
             ? t("loggingIn", "Đang đăng nhập…")

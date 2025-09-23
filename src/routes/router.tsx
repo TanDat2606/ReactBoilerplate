@@ -1,6 +1,7 @@
 import { createBrowserRouter } from 'react-router-dom';
 import { lazy } from 'react';
-import ProtectedRoute from '@/component/ProtectedRoute'; 
+import ProtectedRoute from '@/component/ProtectedRoute';
+import { RegisterForm } from '@/pages/RegisterForm';
 
 const RootLayout = lazy(() => import('@/layouts/RootLayout'));
 const Home = lazy(() => import('@/pages/Home'));
@@ -24,6 +25,14 @@ export const router = createBrowserRouter([
           </ProtectedRoute>
         ),
       },
+      {
+        path: 'register',
+        element: (
+          <ProtectedRoute>
+            <RegisterForm />
+          </ProtectedRoute>
+        ),
+      }
     ],
   },
 ]);

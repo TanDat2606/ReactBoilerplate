@@ -11,7 +11,7 @@ await enableMocking();
 import '@/index.css';
 import React from 'react';
 import ReactDOM from 'react-dom/client';
-import './i18n';
+import '@/i18n/i18n'
 import { RouterProvider } from 'react-router-dom';
 import { router } from './routes/router';
 import { QueryClientProvider } from '@tanstack/react-query';
